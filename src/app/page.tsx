@@ -32,34 +32,20 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Features",
-          id: "#features",
-        },
+          name: "Features",          id: "#features"},
         {
-          name: "About",
-          id: "#about",
-        },
+          name: "About",          id: "#about"},
         {
-          name: "Metrics",
-          id: "#metrics",
-        },
+          name: "Metrics",          id: "#metrics"},
         {
-          name: "Trust",
-          id: "#social-proof",
-        },
+          name: "Trust",          id: "#social-proof"},
         {
-          name: "FAQ",
-          id: "#faq",
-        },
+          name: "FAQ",          id: "#faq"},
         {
-          name: "Contact",
-          id: "#contact",
-        },
+          name: "Contact",          id: "#contact"},
       ]}
       button={{
-        text: "Download Now",
-        href: "#download",
-      }}
+        text: "Download Now",        href: "#download"}}
       brandName="HabitFlow"
     />
   </div>
@@ -67,68 +53,43 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroCentered
       background={{
-        variant: "sparkles-gradient",
-      }}
+        variant: "sparkles-gradient"}}
       title="Master Your Habits, Transform Your Life."
       description="HabitFlow helps you build and maintain positive habits with an intuitive and powerful mobile app. Track your progress, stay motivated, and achieve your goals effortlessly."
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg",
-          alt: "User 1",
-        },
+          src: "http://img.b2bpic.net/free-photo/thoughtful-blond-business-woman-sitting-couch_23-2148095700.jpg",          alt: "User 1"},
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-66975.jpg",
-          alt: "User 2",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-young-female-dentist-dentistry-concept-dental-treatment_169016-66975.jpg",          alt: "User 2"},
         {
-          src: "http://img.b2bpic.net/free-photo/smiley-tattoo-artist-indoors-side-view_23-2149445974.jpg",
-          alt: "User 3",
-        },
+          src: "http://img.b2bpic.net/free-photo/smiley-tattoo-artist-indoors-side-view_23-2149445974.jpg",          alt: "User 3"},
         {
-          src: "http://img.b2bpic.net/free-photo/close-up-model-posing_23-2149154619.jpg",
-          alt: "User 4",
-        },
+          src: "http://img.b2bpic.net/free-photo/close-up-model-posing_23-2149154619.jpg",          alt: "User 4"},
         {
-          src: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg",
-          alt: "New User Avatar",
-        },
+          src: "http://img.b2bpic.net/free-photo/close-up-portrait-stylish-pretty-young-woman-look-professional-cross-hands-chest-smiling-confident-camera-wear-glasses-standing-near-reception-office-hall-discuss-business_197531-22165.jpg",          alt: "New User Avatar"},
       ]}
       avatarText="Join 500,000+ habit builders!"
       buttons={[
         {
-          text: "Download on the App Store",
-          href: "#download",
-        },
+          text: "Download on the App Store",          href: "#download"},
         {
-          text: "Get it on Google Play",
-          href: "#download",
-        },
+          text: "Get it on Google Play",          href: "#download"},
       ]}
       buttonAnimation="slide-up"
       marqueeItems={[
         {
-          type: "text-icon",
-          text: "Set Your Goals",
-          icon: Target,
+          type: "text-icon",          text: "Set Your Goals",          icon: Target,
         },
         {
-          type: "text",
-          text: "Track Daily Progress",
+          type: "text",          text: "Track Daily Progress"},
+        {
+          type: "text-icon",          text: "Get Smart Reminders",          icon: Bell,
         },
         {
-          type: "text-icon",
-          text: "Get Smart Reminders",
-          icon: Bell,
+          type: "text-icon",          text: "Visualize Your Growth",          icon: BarChart,
         },
         {
-          type: "text-icon",
-          text: "Visualize Your Growth",
-          icon: BarChart,
-        },
-        {
-          type: "text-icon",
-          text: "Celebrate Achievements",
-          icon: Sparkles,
+          type: "text-icon",          text: "Celebrate Achievements",          icon: Sparkles,
         },
       ]}
     />
@@ -142,23 +103,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       features={[
         {
-          title: "Daily Tracking Simplified",
-          description: "Effortlessly log your habits each day with a clean, intuitive interface. Stay on top of your streaks and progress.",
-          imageSrc: "http://img.b2bpic.net/free-photo/mystical-numerology-scene_52683-107763.jpg",
-          imageAlt: "Daily Tracking Icon",
-        },
+          title: "Daily Tracking Simplified",          description: "Effortlessly log your habits each day with a clean, intuitive interface. Stay on top of your streaks and progress.",          imageSrc: "http://img.b2bpic.net/free-photo/mobile-screen-showing-daily-checklist-habits-app_23-2149021834.jpg",          imageAlt: "HabitFlow Daily Tracking App Screen"},
         {
-          title: "Insightful Progress Visualization",
-          description: "See your growth over time with beautiful charts and graphs. Understand your patterns and celebrate your achievements.",
-          imageSrc: "http://img.b2bpic.net/free-photo/computer-dark-room-with-graphs-screen_169016-57447.jpg",
-          imageAlt: "Progress Visualization Icon",
-        },
+          title: "Insightful Progress Visualization",          description: "See your growth over time with beautiful charts and graphs. Understand your patterns and celebrate your achievements.",          imageSrc: "http://img.b2bpic.net/free-photo/digital-chart-screen-with-graphs_23-2149168923.jpg",          imageAlt: "HabitFlow Progress Analytics Dashboard"},
         {
-          title: "Personalized Reminder System",
-          description: "Never miss a habit with smart, customizable reminders. Get prompts exactly when you need them to stay consistent.",
-          imageSrc: "http://img.b2bpic.net/free-photo/red-lights-check-icon_53876-64698.jpg",
-          imageAlt: "Personalized Reminders Icon",
-        },
+          title: "Personalized Reminder System",          description: "Never miss a habit with smart, customizable reminders. Get prompts exactly when you need them to stay consistent.",          imageSrc: "http://img.b2bpic.net/free-photo/phone-with-notification-icon_23-2149156096.jpg",          imageAlt: "HabitFlow App Notification on Phone"},
       ]}
       title="Core Features Designed for Your Success"
       description="HabitFlow combines powerful tools with a user-friendly interface to make habit building simple and effective."
@@ -182,29 +131,11 @@ export default function LandingPage() {
       useInvertedBackground={true}
       metrics={[
         {
-          id: "metric-1",
-          value: "90%",
-          title: "Habit Completion Rate",
-          description: "Users who consistently achieve their daily goals.",
-          imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-flat-design-gamification-illustration_23-2149279407.jpg",
-          imageAlt: "Task Completion Illustration",
-        },
+          id: "metric-1",          value: "90%",          title: "Habit Completion Rate",          description: "Users who consistently achieve their daily goals.",          imageSrc: "http://img.b2bpic.net/free-vector/hand-drawn-flat-design-gamification-illustration_23-2149279407.jpg",          imageAlt: "Task Completion Illustration"},
         {
-          id: "metric-2",
-          value: "200+",
-          title: "Days Streaked",
-          description: "Average longest habit streak maintained by our users.",
-          imageSrc: "http://img.b2bpic.net/free-photo/arrow-symbol-illustrated_23-2151909738.jpg",
-          imageAlt: "Habit Growth Illustration",
-        },
+          id: "metric-2",          value: "200+",          title: "Days Streaked",          description: "Average longest habit streak maintained by our users.",          imageSrc: "http://img.b2bpic.net/free-photo/arrow-symbol-illustrated_23-2151909738.jpg",          imageAlt: "Habit Growth Illustration"},
         {
-          id: "metric-3",
-          value: "4.8/5",
-          title: "App Store Rating",
-          description: "Rated excellent by our growing community of users.",
-          imageSrc: "http://img.b2bpic.net/free-photo/door-leading-magical-world_23-2151038248.jpg",
-          imageAlt: "App User Community Illustration",
-        },
+          id: "metric-3",          value: "4.8/5",          title: "App Store Rating",          description: "Rated excellent by our growing community of users.",          imageSrc: "http://img.b2bpic.net/free-photo/door-leading-magical-world_23-2151038248.jpg",          imageAlt: "App User Community Illustration"},
       ]}
       title="Real Results, Real Impact"
       description="See how HabitFlow is making a difference in the lives of thousands."
@@ -216,14 +147,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "TechCrunch",
-        "Forbes",
-        "Wired",
-        "Lifehacker",
-        "The Verge",
-        "Gizmodo",
-        "Mashable",
-      ]}
+        "TechCrunch",        "Forbes",        "Wired",        "Lifehacker",        "The Verge",        "Gizmodo",        "Mashable"]}
       title="Trusted by Leading Publications"
       description="HabitFlow has been featured and recommended by top tech and lifestyle media."
     />
@@ -235,30 +159,15 @@ export default function LandingPage() {
       useInvertedBackground={true}
       faqs={[
         {
-          id: "faq-1",
-          title: "What makes HabitFlow different?",
-          content: "HabitFlow focuses on a minimalist design and powerful analytics to provide a distraction-free environment for building and tracking habits effectively.",
-        },
+          id: "faq-1",          title: "What makes HabitFlow different?",          content: "HabitFlow focuses on a minimalist design and powerful analytics to provide a distraction-free environment for building and tracking habits effectively."},
         {
-          id: "faq-2",
-          title: "Is HabitFlow free to use?",
-          content: "HabitFlow offers a robust free version with core features. A premium subscription unlocks advanced analytics, unlimited habits, and custom themes.",
-        },
+          id: "faq-2",          title: "Is HabitFlow free to use?",          content: "HabitFlow offers a robust free version with core features. A premium subscription unlocks advanced analytics, unlimited habits, and custom themes."},
         {
-          id: "faq-3",
-          title: "What platforms is HabitFlow available on?",
-          content: "HabitFlow is available on both iOS and Android devices, ensuring you can track your habits no matter your smartphone.",
-        },
+          id: "faq-3",          title: "What platforms is HabitFlow available on?",          content: "HabitFlow is available on both iOS and Android devices, ensuring you can track your habits no matter your smartphone."},
         {
-          id: "faq-4",
-          title: "Can I sync HabitFlow across devices?",
-          content: "Yes, your HabitFlow data automatically syncs across all your logged-in devices, so your progress is always up-to-date.",
-        },
+          id: "faq-4",          title: "Can I sync HabitFlow across devices?",          content: "Yes, your HabitFlow data automatically syncs across all your logged-in devices, so your progress is always up-to-date."},
         {
-          id: "faq-5",
-          title: "How do I get started with HabitFlow?",
-          content: "Simply download the app from your preferred app store, create an account, and start adding your first habits. Our onboarding guides you through the process.",
-        },
+          id: "faq-5",          title: "How do I get started with HabitFlow?",          content: "Simply download the app from your preferred app store, create an account, and start adding your first habits. Our onboarding guides you through the process."},
       ]}
       title="Frequently Asked Questions"
       description="Find quick answers to the most common questions about HabitFlow."
@@ -273,22 +182,14 @@ export default function LandingPage() {
       description="Have questions or need support? Fill out the form below and our team will get back to you."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Your Name",
-          required: true,
+          name: "name",          type: "text",          placeholder: "Your Name",          required: true,
         },
         {
-          name: "email",
-          type: "email",
-          placeholder: "Your Email",
-          required: true,
+          name: "email",          type: "email",          placeholder: "Your Email",          required: true,
         },
       ]}
       textarea={{
-        name: "message",
-        placeholder: "Your Message",
-        rows: 5,
+        name: "message",        placeholder: "Your Message",        rows: 5,
         required: true,
       }}
       imageSrc="http://img.b2bpic.net/free-photo/serious-businessman-headset-using-laptop_74855-3069.jpg"
@@ -306,19 +207,13 @@ export default function LandingPage() {
       socialLinks={[
         {
           icon: Twitter,
-          href: "#",
-          ariaLabel: "Twitter",
-        },
+          href: "#",          ariaLabel: "Twitter"},
         {
           icon: Instagram,
-          href: "#",
-          ariaLabel: "Instagram",
-        },
+          href: "#",          ariaLabel: "Instagram"},
         {
           icon: Linkedin,
-          href: "#",
-          ariaLabel: "LinkedIn",
-        },
+          href: "#",          ariaLabel: "LinkedIn"},
       ]}
     />
   </div>
